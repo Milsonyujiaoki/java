@@ -1,0 +1,309 @@
+Panorama Completo de Java
+
+Java Official Website
+
+O que é Java?
+
+Java é uma linguagem criada na década de 1990 por James Gosling na empresa Sun Microsystems.
+
+Primeira versão pública:
+
+1995
+
+O objetivo original não era criar uma linguagem para web ou sistemas corporativos.
+
+Inicialmente, o projeto visava dispositivos eletrônicos embarcados (embedded systems).
+
+O nome original do projeto era:
+
+Oak
+
+Depois foi renomeado para Java.
+
+O Problema que Java Tentava Resolver
+
+Na década de 90 existia um grande problema:
+
+Programa compilado para Windows
+↓
+Não roda em Unix
+
+Programa compilado para Unix
+↓
+Não roda em Mac
+
+Cada sistema exigia recompilação.
+
+A proposta revolucionária do Java foi:
+
+"Write Once, Run Anywhere" (WORA)
+
+Escreva uma vez
+↓
+Execute em qualquer lugar
+Como Isso Foi Possível?
+
+Através da JVM.
+
+JVM (Java Virtual Machine)
+
+Java não compila diretamente para código nativo.
+
+Fluxo:
+
+Código Java
+     ↓
+javac
+     ↓
+Bytecode (.class)
+     ↓
+JVM
+     ↓
+Sistema Operacional
+
+A JVM atua como uma camada intermediária.
+
+Filosofia da Linguagem
+
+Java foi construída com foco em:
+
+Portabilidade
+Confiabilidade
+Manutenção
+Escalabilidade
+Segurança
+
+Enquanto C prioriza:
+
+Controle
+Performance
+
+Java prioriza:
+
+Estabilidade
+Produtividade
+História e Evolução
+Java 1.0 (1995)
+
+Foco em aplicações desktop.
+
+Java EE (Enterprise Edition)
+
+Transformou Java na principal linguagem corporativa do mundo.
+
+Hoje chamada:
+
+Jakarta EE
+
+Java Moderno
+
+A partir do Java 8, a linguagem passou por uma modernização significativa:
+
+Lambdas
+Streams
+Records
+Pattern Matching
+Virtual Threads
+Tipo de Linguagem
+Compilada + Interpretada/JIT
+
+Java é um híbrido.
+
+Java Source
+      ↓
+Bytecode
+      ↓
+JVM
+      ↓
+JIT Compiler
+      ↓
+Código Nativo
+Tipagem Estática
+int age = 20;
+Fortemente Tipada
+int age = "20";
+
+Erro.
+
+Paradigmas
+
+Java é multiparadigma.
+
+Orientação a Objetos
+
+Historicamente o principal paradigma.
+
+class User {
+}
+Procedural
+public int sum(int a, int b) {
+    return a + b;
+}
+Funcional
+
+Desde Java 8.
+
+numbers.stream()
+       .filter(...)
+       .map(...)
+       .toList();
+Concorrente
+
+Java possui um dos ecossistemas de concorrência mais maduros da indústria.
+
+Estrutura Fundamental
+Classes
+
+Tudo gira em torno de classes.
+
+public class User {
+}
+Objetos
+User user = new User();
+Encapsulamento
+private String name;
+Herança
+class Admin extends User {
+}
+Interfaces
+
+Uma das bases da arquitetura Java.
+
+interface Repository {
+}
+Garbage Collector
+
+Java possui GC.
+
+O programador normalmente não gerencia memória diretamente.
+
+Comparação:
+
+C
+├── malloc/free
+
+Rust
+├── Ownership
+
+Java
+├── Garbage Collector
+Runtime
+
+A JVM é um runtime extremamente sofisticado.
+
+Ela oferece:
+
+Garbage Collection
+JIT Compilation
+Thread Management
+Reflection
+Class Loading
+Security
+Monitoring
+Threads
+Java NÃO é Single Thread
+
+Desde o início Java foi projetada para concorrência.
+
+Exemplo:
+
+Thread t = new Thread();
+t.start();
+Modelo de Concorrência
+
+Java utiliza threads reais do sistema operacional.
+
+Java Thread
+      ↓
+OS Thread
+      ↓
+CPU
+Virtual Threads
+
+Uma das maiores evoluções recentes.
+
+Introduzidas pelo:
+
+Project Loom
+
+Hoje você pode criar:
+
+Thread.startVirtualThread(...)
+
+Milhões de threads leves.
+
+Conceito semelhante a:
+
+Go
+├── Goroutines
+
+Java
+├── Virtual Threads
+Async
+
+Java possui múltiplas abordagens.
+
+Futures
+CompletableFuture
+Reactive Programming
+
+Muito usada com:
+
+Spring Framework
+Project Reactor
+Sistema de Tipos
+
+Java possui um sistema de tipos robusto.
+
+Generics
+List<String>
+Records
+
+Introduzidos para simplificar DTOs.
+
+record User(
+    String name,
+    int age
+) {}
+Sealed Classes
+
+Controlam herança.
+
+sealed class Shape
+Tratamento de Erros
+
+Java utiliza exceções.
+
+try {
+}
+catch(Exception e) {
+}
+Checked Exceptions
+
+Característica única.
+
+O compilador força o tratamento.
+
+throws IOException
+
+Muitos adoram.
+
+Muitos odeiam.
+
+Ecossistema
+
+Uma das maiores vantagens do Java.
+
+Maven
+
+Apache Maven
+
+Gradle
+
+Gradle
+
+Spring
+
+Talvez o framework corporativo mais importante da indústria.
+
+Spring Framework
